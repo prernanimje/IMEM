@@ -331,6 +331,65 @@ export const clientPartnersData: ClientPartnerItem[] = [
 
 export const portfolioProjects: ProjectItem[] = [
   {
+    id: "happy-streets-nashik",
+    title: "Happy Streets",
+    client: "The Times of India, Maharashtra Times & Fravashi Schools",
+    logo: "/logos/happystreets.png",
+    category: "Experiential Marketing",
+    subtitle: "The Times of India & Maharashtra Times Presents Happy Streets – Car-Free Morning Extravaganza",
+    concept: "A high-energy urban community wellness and car-free street festival presented by The Times of India, Maharashtra Times, and Fravashi Schools in Nashik. Transforming city streets into a vibrant vehicle-free zone every morning, Happy Streets unites families, youth, fitness enthusiasts, school students, and NCC cadets for open-air cycling, skating, sports, and wellness engagement.",
+    description: "Indian Market Events & Promotion managed complete on-ground production, main stage fabrication, sound system rigging, ceremonial balloon launch inauguration, uniformed operations crew deployment, and live coordination for Happy Streets in Nashik on 28th November 2026. The event brought together dignitaries, Fravashi Schools leadership, NCC cadets, and partner brands—including Health Partner Sahyadri Hospitals (Manipal Hospitals) alongside associate sponsors Ivaan Foundation, Wasan Toyota, Skoda Unnati, Suzuki, and VinFast.",
+    outcome: "Created a vibrant, high-footfall open-streets community morning in Nashik, engaging school students, NCC cadets, skaters, and families while delivering seamless sponsor visibility, stage execution, and on-ground operations for The Times of India, Maharashtra Times, and partner brands.",
+    highlights: [
+      "Presented by The Times of India, Maharashtra Times & Fravashi Schools on 28th Nov 2026 in Nashik",
+      "Health Partner: Sahyadri Hospitals (Manipal Hospitals); Associates: Ivaan Foundation, Wasan Toyota, Skoda, Suzuki & VinFast",
+      "Ceremonial multi-balloon launch inauguration on stage with dignitaries & live emcee",
+      "Uniformed operations crew deployment, stage fabrication, and full outdoor sound production",
+      "Morning street assembly featuring NCC cadets parade, skating squads, and community fitness activities"
+    ],
+    year: "2026",
+    date: "28th Nov 2026 • Nashik",
+    location: "Nashik, Maharashtra",
+    image: "/photos/street1.jpeg",
+    images: [
+      "/photos/street1.jpeg",
+      "/photos/street3.jpeg",
+      "/photos/street2.jpeg",
+      "/photos/street5.jpeg"
+    ]
+  },
+  {
+    id: "khel-paithani",
+    title: "Khel Paithanicha",
+    client: "Maharashtra Times, TOI & HDFC Bank",
+    logo: "/logos/khelpaithani.png",
+    category: "Competitions",
+    subtitle: "खेळ पैठणीचा (Khel Paithanicha) – Festive Cultural Game Show & Prize Celebration",
+    concept: "A vibrant cultural engagement and festive game competition, 'खेळ पैठणीचा' (Khel Paithanicha), presented by Maharashtra Times, The Times of India (Bennett & Coleman), and HDFC Bank. Designed to celebrate heritage, community spirit, and lively participation, the event brought together local citizens, fitness participants, and families for interactive stage games and grand Paithani saree prize wins.",
+    description: "Indian Market Events & Promotion managed the stage fabrication, festive backdrop branding, sound and wireless mic production, energetic emcee coordination, and stage prize presentations for Khel Paithanicha in Nashik on 29th November 2026. Participants engaged in spirited on-stage game rounds led by the anchor, culminating in celebratory awards of traditional Paithani sarees and curated gift hampers alongside Maharashtra Times and HDFC Bank representatives.",
+    outcome: "Delivered an energetic, high-participation community showcase in Nashik with delighted winners honored with authentic Paithani sarees and gift hampers, generating strong on-ground audience engagement and unified co-branding for Maharashtra Times, The Times of India, and HDFC Bank.",
+    highlights: [
+      "Presented by Maharashtra Times, Bennett & Coleman (The Times of India) & HDFC Bank",
+      "Hosted on 29th November 2026 in Nashik with energetic community & runner participation",
+      "Interactive stage game rounds hosted with live emcee, sound & wireless mic setup",
+      "Grand Paithani saree & curated gift hamper awards presented to winning participants",
+      "Complete on-ground branding, backdrop installation, and stage coordination"
+    ],
+    year: "2026",
+    date: "29th Nov 2026 • Nashik",
+    location: "Nashik, Maharashtra",
+    image: "/photos/khelpaithani6.jpeg",
+    images: [
+      "/photos/khelpaithani6.jpeg",
+      "/photos/khelpaithani1.jpeg",
+      "/photos/khelpaithani2.jpeg",
+      "/photos/khelpaithani3.jpeg",
+      "/photos/khelpaithani4.jpeg",
+      "/photos/khelpaithani5.jpeg",
+      "/photos/khelpaithani7.jpeg"
+    ]
+  },
+  {
     id: "padwa-pahat-jalgaon",
     title: "HDFC Bank & Maharashtra Times – Padwa Pahat",
     client: "HDFC Bank & Maharashtra Times",
@@ -338,17 +397,17 @@ export const portfolioProjects: ProjectItem[] = [
     category: "Experiential Marketing",
     subtitle: "पाडवा पहाट – Festive Treats Diwali Morning Musical Concert in Jalgaon",
     concept: "A signature Diwali morning cultural extravaganza, 'पाडवा पहाट' (Padwa Pahat – परिवर्तनाची पहाट), organized in Jalgaon in association with HDFC Bank (under their nationwide 'Festive Treats' campaign) and Maharashtra Times. The event celebrates the auspicious occasion of Diwali Padwa through an enchanting dawn musical concert featuring traditional Indian classical, devotional, and semi-classical melodies, creating an inspiring community gathering for families and citizens.",
-    description: "Indian Market Events & Promotion delivered comprehensive end-to-end event management, acoustic production, stage fabrication, and on-ground coordination for the grand Padwa Pahat celebrations held yesterday in Jalgaon. The morning gathering commenced with live musical renditions by celebrated classical and devotional vocalists accompanied by harmonium, tabla, pakhawaj, keyboard, and strings. The event also featured the high-profile unveiling of the special Maharashtra Times Diwali festive magazine by distinguished guests and community leaders, coupled with HDFC Bank Festive Treats promotional visibility and seamless guest hospitality for a packed hall of community attendees in traditional festive attire.",
+    description: "Indian Market Events & Promotion delivered comprehensive end-to-end event management, acoustic production, stage fabrication, and on-ground coordination for the grand Padwa Pahat celebrations held on 10th November 2026 in Jalgaon. The morning gathering commenced with live musical renditions by celebrated classical and devotional vocalists accompanied by harmonium, tabla, pakhawaj, keyboard, and strings. The event also featured the high-profile unveiling of the special Maharashtra Times Diwali festive magazine by distinguished guests and community leaders, coupled with HDFC Bank Festive Treats promotional visibility and seamless guest hospitality for a packed hall of community attendees in traditional festive attire.",
     outcome: "Convened a packed auditorium of music aficionados, families, and community members for an unforgettable Diwali dawn celebration in Jalgaon, achieved widespread brand engagement and celebratory resonance for HDFC Bank's Festive Treats campaign, and orchestrated a prestigious launch platform for the Maharashtra Times festive publication with immaculate stage, sound, and event production.",
     highlights: [
-      "Held yesterday at Jalgaon in association with HDFC Bank (Festive Treats)",
+      "Held on 10th November 2026 at Jalgaon in association with HDFC Bank (Festive Treats)",
       "Co-organized in association with Maharashtra Times, The Times of India & Rotary Club of Jalgaon West",
       "Live classical, abhang, and festive musical renditions by an accomplished ensemble of musicians",
       "Formal stage unveiling of the Maharashtra Times Diwali festive edition by honored guests",
       "End-to-end turnkey event management: thematic stage backdrop, acoustic sound, lighting, and hospitality"
     ],
     year: "2026",
-    date: "Held Yesterday (Diwali Padwa) • Jalgaon",
+    date: "10th Nov 2026 (Diwali Padwa) • Jalgaon",
     location: "Jalgaon, Maharashtra",
     image: "/photos/padwa1.jpeg",
     images: [
@@ -368,18 +427,18 @@ export const portfolioProjects: ProjectItem[] = [
     category: "CSR / Community Engagement",
     subtitle: "Know. Detect. Protect. – Cancer Awareness & Early Detection Drive for ASHA Workers",
     concept: "A large-scale public health and preventive oncology initiative jointly organized with the Public Health Department (सार्वजनिक आरोग्य विभाग, महाराष्ट्र शासन) and The Times of India (Bennett & Coleman). The program empowers grassroots healthcare providers and ASHA health volunteers (आशा स्वयंसेविका) with vital clinical knowledge on early cancer symptoms, self-examination, screening protocols, and community outreach methodologies.",
-    description: "Indian Market Events & Promotion planned, managed, and executed the end-to-end event production, audio-visual rigging, and logistics for this massive cancer awareness symposium. With hundreds of ASHA health workers attending in their signature pink uniforms, the setup included professional stage design with thematic floral arrangements, formal lamp lighting (दीप प्रज्वलन) ceremony with medical dignitaries, guest felicitation protocols, multi-tier audio-visual projection systems, comprehensive auditorium crowd management, and impactful outdoor awareness branding and informational signage. The drive is actively ongoing across multiple cities to expand grassroots cancer detection and community health screening networks.",
+    description: "Indian Market Events & Promotion planned, managed, and executed the end-to-end event production, audio-visual rigging, and logistics for this massive cancer awareness symposium. With hundreds of ASHA health workers attending in their signature pink uniforms, the setup included professional stage design with thematic floral arrangements, formal lamp lighting (दीप प्रज्वलन) ceremony with medical dignitaries, guest felicitation protocols, multi-tier audio-visual projection systems, comprehensive auditorium crowd management, and impactful outdoor awareness branding and informational signage. Commencing on 31st October 2026, the multi-city drive was successfully completed across Maharashtra, expanding grassroots cancer detection and community health screening networks.",
     outcome: "Successfully mobilized and trained hundreds of frontline ASHA healthcare workers in early cancer detection and public awareness techniques, established seamless institutional collaboration between government health departments and leading media houses, and delivered an impeccably executed multi-city awareness campaign that bridges medical expertise with grassroots community health.",
     highlights: [
-      "Ongoing public health initiative actively conducted across multiple cities",
+      "Multi-city public health campaign successfully completed (Started 31st Oct 2026)",
       "Specialized cancer awareness and early detection training for grassroots ASHA volunteers",
       "Joint initiative of Maharashtra Public Health Dept & The Times of India",
       "Grand auditorium convention featuring medical keynotes, formal lamp lighting & expert panels",
       "End-to-end event management: stage fabrication, AV systems, hospitality, and event collaterals"
     ],
-    year: "2026 (Ongoing)",
-    date: "Ongoing Campaign • Multiple Cities",
-    location: "Ongoing Across Multiple Cities",
+    year: "2026",
+    date: "31st Oct 2026 • Multi-City",
+    location: "Multiple Cities, Maharashtra",
     image: "/photos/cancer1.jpeg",
     images: [
       "/photos/cancer1.jpeg",
@@ -400,17 +459,17 @@ export const portfolioProjects: ProjectItem[] = [
     category: "CSR / Community Engagement",
     subtitle: "CALS Initiative – Making India HeartSTRONG! CPR Training Camp",
     concept: "A nationwide public health and community lifesaving initiative by Sun Pharma under the CALS Initiative (CPR As a Life Skill Initiative) in association with SATS Academy, empowering citizens with vital hands-on Cardiopulmonary Resuscitation (CPR) skills to save lives during sudden cardiac arrest.",
-    description: "Indian Market Events & Promotion manages and executes on-ground CPR training camps across high-footfall public parks, residential hubs, educational grounds, and community centers in multiple cities. The program features interactive live demonstrations by certified life-support trainers, practical hands-on CPR training on adult and child mannequins using cprCUBE PRO feedback systems, emergency response protocols, and direct public engagement to build widespread community preparedness.",
+    description: "Indian Market Events & Promotion managed and executed on-ground CPR training camps across high-footfall public parks, residential hubs, educational grounds, and community centers in multiple cities. The program featured interactive live demonstrations by certified life-support trainers, practical hands-on CPR training on adult and child mannequins using cprCUBE PRO feedback systems, emergency response protocols, and direct public engagement to build widespread community preparedness.",
     outcome: "Trained hundreds of community members and residents in life-saving CPR techniques, raised widespread awareness on sudden cardiac arrest response, and delivered highly organized outdoor engagement setups across key residential and public park locations across multiple cities.",
     highlights: [
-      "Ongoing public lifesaving initiative conducted across multiple cities",
+      "Multi-city public lifesaving initiative successfully concluded (Started 15th Oct 2026)",
       "Hands-on training on CPR mannequins with certified life-support trainers",
       "Sun Pharma's 'Making India HeartSTRONG!' & CALS Initiative partnership",
       "Engaging diverse community groups, morning walkers, youth, and families"
     ],
-    year: "2026 (Ongoing)",
-    date: "Ongoing Drive • Multiple Cities",
-    location: "Ongoing Across Multiple Cities",
+    year: "2026",
+    date: "15th Oct 2026 • Multi-City",
+    location: "Multiple Cities, India",
     image: "/photos/cpr3.jpeg",
     images: [
       "/photos/cpr3.jpeg",
@@ -569,11 +628,9 @@ export const portfolioProjects: ProjectItem[] = [
       "/events/toi-icons-healthcare-main.jpeg",
       "/events/toi-icons-healthcare-photo1.jpeg",
       "/events/toi-icons-healthcare-photo2.jpeg",
-      "/events/toi-icons-healthcare-photo3.jpeg",
       "/events/toi-icons-healthcare-photo4.jpeg",
       "/events/toi-icons-healthcare-photo5.jpeg",
-      "/events/toi-icons-healthcare-photo6.jpeg",
-      "/events/toi-icons-healthcare-showcase.jpg"
+      "/events/toi-icons-healthcare-photo6.jpeg"
     ]
   },
   {
@@ -935,9 +992,11 @@ export const portfolioProjects: ProjectItem[] = [
 ];
 
 export const heldProgramsList: HeldProgramItem[] = [
-  { name: "Padwa Pahat", logo: "/logos/hdfc.png", projectId: "padwa-pahat-jalgaon", category: "Diwali Morning Cultural IP", clientOrOrganizer: "HDFC Bank & Maharashtra Times", highlight: "Held Yesterday at Jalgaon (Festive Treats)" },
-  { name: "Cancer Awareness Program", logo: "/logos/arogya.png", projectId: "cancer-awareness-program", category: "Public Health & Cancer Awareness", clientOrOrganizer: "सार्वजनिक आरोग्य विभाग, महाराष्ट्र शासन", highlight: "Ongoing in Multiple Cities (ASHA Workers Drive)" },
-  { name: "Sun Pharma CPR Program", logo: "/logos/sunpharma.png", projectId: "sun-pharma-cpr", category: "CSR Lifesaving CPR Drive", clientOrOrganizer: "Sun Pharma", highlight: "CALS CPR Training (Ongoing in Multiple Cities)" },
+  { name: "Happy Streets", logo: "/logos/happystreets.png", projectId: "happy-streets-nashik", category: "Car-Free Community Festival", clientOrOrganizer: "TOI, Maharashtra Times & Fravashi Schools", highlight: "28th Nov 2026 • Nashik" },
+  { name: "Khel Paithanicha", logo: "/logos/khelpaithani.png", projectId: "khel-paithani", category: "Cultural Game Show & Competition", clientOrOrganizer: "Maharashtra Times, TOI & HDFC Bank", highlight: "29th Nov 2026 • Nashik" },
+  { name: "Padwa Pahat", logo: "/logos/hdfc.png", projectId: "padwa-pahat-jalgaon", category: "Diwali Morning Cultural IP", clientOrOrganizer: "HDFC Bank & Maharashtra Times", highlight: "10th Nov 2026 at Jalgaon (Festive Treats)" },
+  { name: "Cancer Awareness Program", logo: "/logos/arogya.png", projectId: "cancer-awareness-program", category: "Public Health & Cancer Awareness", clientOrOrganizer: "सार्वजनिक आरोग्य विभाग, महाराष्ट्र शासन", highlight: "ASHA Workers Drive • 31st Oct 2026" },
+  { name: "Sun Pharma CPR Program", logo: "/logos/sunpharma.png", projectId: "sun-pharma-cpr", category: "CSR Lifesaving CPR Drive", clientOrOrganizer: "Sun Pharma", highlight: "CALS CPR Training • 15th Oct 2026" },
   { name: "HP", logo: "/logos/hp.png", projectId: "hp-minitek", category: "Corporate Technology Summit", clientOrOrganizer: "HP", highlight: "HP miniTEK Conference (25th & 27th Oct)" },
   { name: "MT Helpline", logo: "/logos/mt.png", projectId: "mt-helpline", category: "Student Merit Financial Award", clientOrOrganizer: "Maharashtra Times", highlight: "Awarding Prize Money to Top Scorers (6 Cities)" },
   { name: "MEG Scholars Academy", logo: "/logos/mega.png", projectId: "meg-scholars", category: "Creative Children Celebration", clientOrOrganizer: "MEG Scholars & MT", highlight: "My Bappa & My Colours (Mumbai)" },

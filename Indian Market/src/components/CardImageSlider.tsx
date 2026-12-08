@@ -134,6 +134,7 @@ export const CardImageSlider: React.FC<CardImageSliderProps> = ({
               width: '100%',
               height: '100%',
               objectFit: 'cover',
+              objectPosition: 'center 25%',
               opacity: isActive ? 1 : 0,
               transition: 'opacity 0.4s ease-in-out',
               pointerEvents: isActive ? 'auto' : 'none'

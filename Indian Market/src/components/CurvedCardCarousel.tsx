@@ -18,12 +18,49 @@ interface HeldCardItem {
 
 const HELD_CARDS_DATA: HeldCardItem[] = [
   {
+    id: 'happy-streets-nashik',
+    name: 'Happy Streets',
+    client: 'TOI, MT & Fravashi Schools',
+    category: 'Community Festival',
+    highlight: '28th Nov 2026 • Nashik',
+    tileIndex: 0,
+    tag: 'HAPPY STREETS',
+    imageFallback: '/photos/street1.jpeg',
+    images: [
+      '/photos/street1.jpeg',
+      '/photos/street3.jpeg',
+      '/photos/street2.jpeg',
+      '/photos/street5.jpeg'
+    ],
+    projectId: 'happy-streets-nashik'
+  },
+  {
+    id: 'khel-paithani',
+    name: 'Khel Paithanicha',
+    client: 'MT, TOI & HDFC Bank',
+    category: 'Cultural Competition',
+    highlight: '29th Nov 2026 • Nashik',
+    tileIndex: 1,
+    tag: 'KHEL PAITHANI',
+    imageFallback: '/photos/khelpaithani6.jpeg',
+    images: [
+      '/photos/khelpaithani6.jpeg',
+      '/photos/khelpaithani1.jpeg',
+      '/photos/khelpaithani2.jpeg',
+      '/photos/khelpaithani3.jpeg',
+      '/photos/khelpaithani4.jpeg',
+      '/photos/khelpaithani5.jpeg',
+      '/photos/khelpaithani7.jpeg'
+    ],
+    projectId: 'khel-paithani'
+  },
+  {
     id: 'padwa-pahat-jalgaon',
     name: 'Padwa Pahat – Diwali Musical',
     client: 'HDFC Bank & MT',
     category: 'Cultural Celebration',
-    highlight: 'Held Yesterday at Jalgaon • Festive Treats',
-    tileIndex: 0,
+    highlight: '10th Nov 2026 • Jalgaon • Festive Treats',
+    tileIndex: 2,
     tag: 'DIWALI PADWA',
     imageFallback: '/photos/padwa1.jpeg',
     images: [
@@ -41,8 +78,8 @@ const HELD_CARDS_DATA: HeldCardItem[] = [
     name: 'Cancer Awareness Program',
     client: 'सार्वजनिक आरोग्य विभाग',
     category: 'Public Health',
-    highlight: 'Ongoing in Multiple Cities • ASHA Workers',
-    tileIndex: 1,
+    highlight: '31st Oct 2026 • Multi-City',
+    tileIndex: 3,
     tag: 'CANCER AWARENESS',
     imageFallback: '/photos/cancer1.jpeg',
     images: [
@@ -63,7 +100,7 @@ const HELD_CARDS_DATA: HeldCardItem[] = [
     client: 'HP',
     category: 'Corporate Events',
     highlight: 'Industry Meet 25th Oct • HP Event 27th Oct',
-    tileIndex: 2,
+    tileIndex: 4,
     tag: 'TECH CONFERENCE',
     imageFallback: '/photos/hp1.jpeg',
     images: [
@@ -79,8 +116,8 @@ const HELD_CARDS_DATA: HeldCardItem[] = [
     name: 'Sun Pharma CPR Initiative',
     client: 'Sun Pharma',
     category: 'CSR / Lifesaving',
-    highlight: 'CALS CPR Training (Ongoing, Multiple Cities)',
-    tileIndex: 3,
+    highlight: '15th Oct 2026 • Multi-City',
+    tileIndex: 5,
     tag: 'LIFESAVING',
     imageFallback: '/photos/cpr3.jpeg',
     images: [
@@ -97,7 +134,7 @@ const HELD_CARDS_DATA: HeldCardItem[] = [
     client: 'Maharashtra Times',
     category: 'Student Merit Financial Award',
     highlight: 'Awarding Prize Money to Top Scorers',
-    tileIndex: 4,
+    tileIndex: 6,
     tag: 'MERIT AWARDS',
     imageFallback: '/photos/mt-photo.jpg',
     projectId: 'mt-helpline'
@@ -108,7 +145,7 @@ const HELD_CARDS_DATA: HeldCardItem[] = [
     client: 'MEG Scholars Academy',
     category: 'Creative Celebration',
     highlight: 'Ganesh Chaturthi Art & Creativity',
-    tileIndex: 5,
+    tileIndex: 7,
     tag: 'CREATIVE CELEBRATION',
     imageFallback: '/photos/Mega1.jpg',
     projectId: 'meg-scholars'
@@ -119,7 +156,7 @@ const HELD_CARDS_DATA: HeldCardItem[] = [
     client: 'Sony YAY!',
     category: 'School Engagement Activity',
     highlight: 'Values, Fun & Teamwork',
-    tileIndex: 6,
+    tileIndex: 8,
     tag: 'SCHOOL ENGAGEMENT',
     imageFallback: '/photos/sony1.jpg',
     projectId: 'sony-yay-break-time'
@@ -130,7 +167,7 @@ const HELD_CARDS_DATA: HeldCardItem[] = [
     client: 'The Times of India',
     category: 'Award Ceremony for Teachers',
     highlight: 'ICONS of Education 2026 • Nagpur',
-    tileIndex: 7,
+    tileIndex: 9,
     tag: 'EDUCATION AWARDS',
     imageFallback: '/photos/edu1.jpg',
     projectId: 'toi-icons-education'
@@ -141,7 +178,7 @@ const HELD_CARDS_DATA: HeldCardItem[] = [
     client: 'The Times of India',
     category: 'Award Ceremony for Doctors',
     highlight: 'ICONS of Healthcare 2026 • Nashik',
-    tileIndex: 8,
+    tileIndex: 10,
     tag: 'HEALTHCARE AWARDS',
     imageFallback: '/events/toi-icons-healthcare-main.jpeg',
     projectId: 'toi-icons-healthcare'
@@ -152,7 +189,7 @@ const HELD_CARDS_DATA: HeldCardItem[] = [
     client: 'Pentel',
     category: 'Product Demonstration',
     highlight: 'Interactive School Learning Sessions',
-    tileIndex: 9,
+    tileIndex: 11,
     tag: 'BRAND ACTIVATION',
     imageFallback: '/photos/pen1.jpg',
     projectId: 'pentel-write-and-shine'
@@ -163,7 +200,7 @@ const HELD_CARDS_DATA: HeldCardItem[] = [
     client: 'Smart Bazaar',
     category: 'Culinary Competition',
     highlight: 'In-Store Culinary Contest • Nagpur',
-    tileIndex: 10,
+    tileIndex: 12,
     tag: 'CULINARY SHOWCASE',
     imageFallback: '/photos/bazar1.jpg',
     projectId: 'smart-bazaar-cooking'
@@ -174,7 +211,7 @@ const HELD_CARDS_DATA: HeldCardItem[] = [
     client: 'The Times of India',
     category: 'Women Achievers Celebration',
     highlight: 'Times Power Women 2026 • Nashik',
-    tileIndex: 11,
+    tileIndex: 13,
     tag: 'LEADERSHIP GALA',
     imageFallback: '/photos/women1.jpg',
     projectId: 'times-power-women'
@@ -185,7 +222,7 @@ const HELD_CARDS_DATA: HeldCardItem[] = [
     client: 'The Times of India',
     category: 'Wellness & Mindfulness',
     highlight: 'Open-Air Group Yoga Across 4+ Cities',
-    tileIndex: 12,
+    tileIndex: 14,
     tag: 'WELLNESS INITIATIVE',
     imageFallback: '/photos/yoga1.jpg',
     projectId: 'times-of-yoga'
@@ -196,7 +233,7 @@ const HELD_CARDS_DATA: HeldCardItem[] = [
     client: 'Maharashtra Times & HDFC Bank',
     category: 'Celebration of Nostalgia',
     highlight: 'Senior Citizen Gathering • Latur',
-    tileIndex: 13,
+    tileIndex: 15,
     tag: 'COMMUNITY GATHERING',
     imageFallback: '/photos/age1.jpg',
     projectId: 'kya-zamana-tha'
